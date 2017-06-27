@@ -1,0 +1,9 @@
+Welcome to the Babe-Aime-Douce wiki!
+
+This diagram shows:
+
+    The master branch
+    A new branch called feature (because we’re doing ‘feature work’ on this branch)
+    The journey that feature takes before it’s merged into master
+
+a branch
